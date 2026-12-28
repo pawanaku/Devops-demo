@@ -10,5 +10,5 @@ A sample DevOps project demonstrating automated build, syntax validation, contai
 
 ## How to Run Locally
 ```bash
-docker build -t devops-cicd-demo .
+docker build -t devops-demo .
 docker run -p 5000:5000 devops-cicd-demo
